@@ -1,10 +1,197 @@
 {
-  "fetchedAt": "2026-11-15T15:15:59.515Z",
+  "fetchedAt": "2026-11-16T17:52:00.621Z",
   "totalSources": 6,
   "sourceErrors": 0,
   "articles": [
     {
       "id": 1,
+      "title": "Telehealth assessment of infant development reliable when compared to gold standard in-person methods | Newswise - Newswise",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOLVVXMmdtaHRQUEhfbXBWSkhKNC1fdVBOQVhBUHZRU2FweGFyTXNMX3NEbzVaWGs2cy1WWGFIdG96bXVxaklQdTBXekdaRXMwNERta3AwX1Z3YzRjY3ltSVdLa3Eza016YmR4WlhMazl6d3Z2LXc4Yy1WeE1BZ2ZRZ0J6c2VkcndTeHM5TWJwRlB3QldFc1N1TExScVNDb3hZbHNGTzBiV2EzQnBKZTZaUGRwLVdTaUk2R2wwcm1zcXRrSHVESjJKQkFkTGdjUjZf0gHQAUFVX3lxTE4tVVcyZ21odFBQSF9tcFZKSEo0LV91UE5BWEFQdlFTYXB4YXJNc0xfc0RvNVpYazZzLVZYYUh0b3ptdXFqSVB1MFd6R1pFczA0RG1rcDBfVndjNGNjeW1JV0trcTNrTXpiZHhaWExrOXp3dnYtdzhjLVZ4TUFnZlFnQnpzZWRyd1N4czlNYnBGUHdCV0VzU3VMTFJxU0NveFlsc0ZPMGJXYTNCcEplNlpQZHAtV1NpSTZHbDBybXNxdGtIdURKMkpCQWRMZ2NSNl8?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxOLVVXMmdtaHRQUEhfbXBWSkhKNC1fdVBOQVhBUHZRU2FweGFyTXNMX3NEbzVaWGs2cy1WWGFIdG96bXVxaklQdTBXekdaRXMwNERta3AwX1Z3YzRjY3ltSVdLa3Eza016YmR4WlhMazl6d3Z2LXc4Yy1WeE1BZ2ZRZ0J6c2VkcndTeHM5TWJwRlB3QldFc1N1TExScVNDb3hZbHNGTzBiV2EzQnBKZTZaUGRwLVdTaUk2R2",
+      "source": "Google News — ADHD Research",
+      "lang": "EN",
+      "icon": "🔬",
+      "date": "2026-11-16T17:15:00.000Z",
+      "domain": "news.google.com"
+    },
+    {
+      "id": 2,
+      "title": "How to stop fighting over screen time if your kid has ADHD - The Washington Post",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaVBrMlNGQ2gzdk0yaWw1OTVDbkZmTkdSY2o3XzNhaFpYaTgxang1bmNYeDAtMU1ZX0F6U0V6Ukh1NjJDc2lXNVdnRWRZWXliQ0xfeWpKYXVlTUpDZklib1NHeUh0cEVZTjdWcDZHaFBld2QxNmZaeU9HT3ZiRGU2dTZRTkRQR1E5VDFJYS1ocmRmNXJjd1R6a2xoUERnZTByX0l0ZW0zNlg0S1k?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaVBrMlNGQ2gzdk0yaWw1OTVDbkZmTkdSY2o3XzNhaFpYaTgxang1bmNYeDAtMU1ZX0F6U0V6Ukh1NjJDc2lXNVdnRWRZWXliQ0xfeWpKYXVlTUpDZklib1NHeUh0cEVZTjdWcDZHaFBld2QxNmZaeU9HT3ZiRGU2dTZRTkRQR1E5VDFJYS1ocmRmNXJjd1R6a2xoUERnZTByX0l0ZW0zNlg0S1k?oc=5\" target=\"_bla",
+      "source": "Google News — ADHD",
+      "lang": "EN",
+      "icon": "🔍",
+      "date": "2026-11-16T17:02:33.000Z",
+      "domain": "news.google.com"
+    },
+    {
+      "id": 3,
+      "title": "Mise à jour de la pétition : Je suis Neuroatypique, Dys, Autiste, TDAH, je vis avec un handicap, c'est MOI ! - MyPetition.org",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMVhJRFJNX3RTeUZXcVB4c1B4ZHpkVW5hZ25SZkdTcmdSa291U1NZUXZoN2l0TUlJaGU3a1ZUTjE5enRwUVRCUUZCNm4yaERBZzZpT2k0eVJEVENsTXRneUI0ZnY1U0l0WnJFZXB3R3hpTTR3ZlNpWU9YM29SRUVmVW42YVNWQUxidG41SmtNOVg0TV9HQTF4LTl2RkM2a0NBbG9tWXVyTE10YjhBOENMdg?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPMVhJRFJNX3RTeUZXcVB4c1B4ZHpkVW5hZ25SZkdTcmdSa291U1NZUXZoN2l0TUlJaGU3a1ZUTjE5enRwUVRCUUZCNm4yaERBZzZpT2k0eVJEVENsTXRneUI0ZnY1U0l0WnJFZXB3R3hpTTR3ZlNpWU9YM29SRUVmVW42YVNWQUxidG41SmtNOVg0TV9HQTF4LTl2RkM2a0NBbG9tWXVyTE10YjhBOENMdg?oc=5\" targe",
+      "source": "Google News — TDAH",
+      "lang": "FR",
+      "icon": "🇫🇷",
+      "date": "2026-11-16T16:09:37.000Z",
+      "domain": "news.google.com"
+    },
+    {
+      "id": 4,
+      "title": "Côtes-d’Armor : Depuis la rentrée, des parents attendent toujours un AESH pour leur fils - Yahoo Actualités",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTDJWWkRiRkM1Y2hzUC1ZZ3Zrd0FfYzlXN1VQZzVndXNiU0V5aURBVzJ1ek9pcTI0cnloU0J0ckQzWFNIanY4Y3p0N0Y2RGVNeFBnSWtLcEpweS1PY0lQa2FwNGxMVlRDd0ZfdWt5R01CNWdqQVhuX2M2TXFLazhpWXh4dDJyQQ?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxOTDJWWkRiRkM1Y2hzUC1ZZ3Zrd0FfYzlXN1VQZzVndXNiU0V5aURBVzJ1ek9pcTI0cnloU0J0ckQzWFNIanY4Y3p0N0Y2RGVNeFBnSWtLcEpweS1PY0lQa2FwNGxMVlRDd0ZfdWt5R01CNWdqQVhuX2M2TXFLazhpWXh4dDJyQQ?oc=5\" target=\"_blank\">Côtes-d’Armor : Depuis la rentrée, des parent",
+      "source": "Google News — TDAH",
+      "lang": "FR",
+      "icon": "🇫🇷",
+      "date": "2026-11-16T14:44:00.000Z",
+      "domain": "news.google.com"
+    },
+    {
+      "id": 5,
+      "title": "Major Trial: ADHD Classroom Accommodations Did Not Help Students - StudyFinds",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE01ZlV4azNKZ3pwU0kyQUEtYUVWV2ZRYV9Gc0U3Q2pHRVVqRkZkT2ZlUnBwc1RTdHZMYWczalNORndUYklYVjZzM1N3Wnd2c3M1T21VVlZGcFpxRXEwbWlqSXgxTFA4MXlubnMwTlNR?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE01ZlV4azNKZ3pwU0kyQUEtYUVWV2ZRYV9Gc0U3Q2pHRVVqRkZkT2ZlUnBwc1RTdHZMYWczalNORndUYklYVjZzM1N3Wnd2c3M1T21VVlZGcFpxRXEwbWlqSXgxTFA4MXlubnMwTlNR?oc=5\" target=\"_blank\">Major Trial: ADHD Classroom Accommodations Did Not Help Students</a>&nbsp;&nbsp",
+      "source": "Google News — ADHD Research",
+      "lang": "EN",
+      "icon": "🔬",
+      "date": "2026-11-16T13:21:11.000Z",
+      "domain": "news.google.com"
+    },
+    {
+      "id": 6,
+      "title": "Angleterre, autisme, TDAH : Le NHS menacé de « défaillances systémiques » - Le Club de Mediapart",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaUlveG1tTmpqNzM3ZGpkYTdyUmItLTdJdEVSYlF6TUpQaWluMGw4bmw0WEhwSFdQQVJiMUh1NUZBSWpUdmpyZmVaUXhwUTQyREQ0enY2UGk5MjkzNGM1bGpQUTIzZ3RlSEloYWdjYS10WjZfNnhxZS1KdG5fOGZzSzhGdFUzblNRR2ZELVhvcXQ3VFhMLVBZc195ZkdKZ044RGdUU2RHNkNkUTZFckhQQ2hQckZMd0k?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOaUlveG1tTmpqNzM3ZGpkYTdyUmItLTdJdEVSYlF6TUpQaWluMGw4bmw0WEhwSFdQQVJiMUh1NUZBSWpUdmpyZmVaUXhwUTQyREQ0enY2UGk5MjkzNGM1bGpQUTIzZ3RlSEloYWdjYS10WjZfNnhxZS1KdG5fOGZzSzhGdFUzblNRR2ZELVhvcXQ3VFhMLVBZc195ZkdKZ044RGdUU2RHNkNkUTZFckhQQ2hQckZMd0k?oc",
+      "source": "Google News — TDAH",
+      "lang": "FR",
+      "icon": "🇫🇷",
+      "date": "2026-11-16T13:19:36.000Z",
+      "domain": "news.google.com"
+    },
+    {
+      "id": 7,
+      "title": "Three Types Of Brain Patterns Linked To ADHD, Anxiety - U.S. News & World Report",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONFhoLTZ0Mzcyc0lSSTVKaWlnOHZmdWI2Ti1WZFhYRjN5TGlOSHpSYkpIMWExRGRpcTNHMzVIMUN5S09JazVaWmNNVXlWTzN2WUY4ZnlHX29jcTJ1SS1ncF96NE9yQ1lTX1FNWnJ6aXNlbF9nRS10RE5FRFhFeDZTWTVoY0Zoalc1N2JDb2djQUExQ05oWnB3NnBXaDB0Ny10Q2FlWDhscW1OdGo4XzQyUVpB?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxONFhoLTZ0Mzcyc0lSSTVKaWlnOHZmdWI2Ti1WZFhYRjN5TGlOSHpSYkpIMWExRGRpcTNHMzVIMUN5S09JazVaWmNNVXlWTzN2WUY4ZnlHX29jcTJ1SS1ncF96NE9yQ1lTX1FNWnJ6aXNlbF9nRS10RE5FRFhFeDZTWTVoY0Zoalc1N2JDb2djQUExQ05oWnB3NnBXaDB0Ny10Q2FlWDhscW1OdGo4XzQyUVpB?oc=5\" tar",
+      "source": "Google News — ADHD",
+      "lang": "EN",
+      "icon": "🔍",
+      "date": "2026-11-16T12:58:14.000Z",
+      "domain": "news.google.com"
+    },
+    {
+      "id": 8,
+      "title": "Three Types Of Brain Patterns Linked To ADHD, Anxiety - HealthDay",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWHl6djJJUkc4N2VxYXpzNU5nSFRNcC1rQnhZZ0tzVEhXWk1mWEg0SVR4ZC12YnJzQ3A1V1ljNlJRU1ByOHIxSWNRRXRidE5fTDJ3ajVZMmxRdWJFcF94NlVIOVNFcXpHbTRkLTNFOHVuMWFUMERKV2VjdzIySFBGWFVQOGE4MU9JT3hsR3IybE04aXdycGxGdlJpb2RuMzdTaEZObERR?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQWHl6djJJUkc4N2VxYXpzNU5nSFRNcC1rQnhZZ0tzVEhXWk1mWEg0SVR4ZC12YnJzQ3A1V1ljNlJRU1ByOHIxSWNRRXRidE5fTDJ3ajVZMmxRdWJFcF94NlVIOVNFcXpHbTRkLTNFOHVuMWFUMERKV2VjdzIySFBGWFVQOGE4MU9JT3hsR3IybE04aXdycGxGdlJpb2RuMzdTaEZObERR?oc=5\" target=\"_blank\">Thr",
+      "source": "Google News — ADHD",
+      "lang": "EN",
+      "icon": "🔍",
+      "date": "2026-11-16T11:30:00.000Z",
+      "domain": "news.google.com"
+    },
+    {
+      "id": 9,
+      "title": "Growing Older on the Spectrum: The Unique Needs of Autistic Adults",
+      "link": "https://www.additudemag.com/old-autistic-adults-supports/",
+      "description": null,
+      "source": "ADDitude Magazine",
+      "lang": "EN",
+      "icon": "📰",
+      "date": "2026-11-16T10:04:53.000Z",
+      "domain": "additudemag.com"
+    },
+    {
+      "id": 10,
+      "title": "TDAH adulte : faut-il vraiment dépenser 500 € pour un bilan neuropsychologique ? - Doctissimo",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOc1ppdU15emUyVmh3cm5Wa0pCdWxIVmF4Y3o2bXNfVGNuRXRFT0hYXzhkLVd0VTJKNTJfV2JEZGF0YzFXV1V3SGNEYTd3Ml8tWkZTMm02UmtYdkVGUG1DVmtWNWZ0bVR3c3d2a2l3NTVYdHRtWXh6WFY1SDQ2N0VoZmdZZ3ZEVjhIV1oxazFoaHlCd3lxcmVLcW9aR1ZmS3NiOWNYOXMxYlRUYXA4NFF6dTlKOEZhQ1JuTjdJbXhJZXZhb3lIMXk3anZ1T2E2Yi1zYlhIUFQtWmprQQ?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxOc1ppdU15emUyVmh3cm5Wa0pCdWxIVmF4Y3o2bXNfVGNuRXRFT0hYXzhkLVd0VTJKNTJfV2JEZGF0YzFXV1V3SGNEYTd3Ml8tWkZTMm02UmtYdkVGUG1DVmtWNWZ0bVR3c3d2a2l3NTVYdHRtWXh6WFY1SDQ2N0VoZmdZZ3ZEVjhIV1oxazFoaHlCd3lxcmVLcW9aR1ZmS3NiOWNYOXMxYlRUYXA4NFF6dTlKOEZhQ1JuTj",
+      "source": "Google News — TDAH",
+      "lang": "FR",
+      "icon": "🇫🇷",
+      "date": "2026-11-16T08:33:45.000Z",
+      "domain": "news.google.com"
+    },
+    {
+      "id": 11,
+      "title": "TDAH de l'adulte : Xurta remboursé depuis le 7 novembre, mais seulement avec ce formulaire du médecin - Selectra",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQc1NSQkdHWXFiYTFzTWN6RFhxTHRBQW5EOXNwbHEwek5ZRENMZ09CNHBBZjJPM0paaEwwdzdpZjNsOE9HM2FENVJDR09VLVdneUdjRzJnZTNBQjZLVV8zSGF4LWphclhmNGd1UzJmQXJmTXBjS01xeUhXUXRKSTBSU09NRzBDeXAzQ0F6ckpvX1NLUEFnVDFuT000XzA?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxQc1NSQkdHWXFiYTFzTWN6RFhxTHRBQW5EOXNwbHEwek5ZRENMZ09CNHBBZjJPM0paaEwwdzdpZjNsOE9HM2FENVJDR09VLVdneUdjRzJnZTNBQjZLVV8zSGF4LWphclhmNGd1UzJmQXJmTXBjS01xeUhXUXRKSTBSU09NRzBDeXAzQ0F6ckpvX1NLUEFnVDFuT000XzA?oc=5\" target=\"_blank\">TDAH de l'adulte",
+      "source": "Google News — TDAH",
+      "lang": "FR",
+      "icon": "🇫🇷",
+      "date": "2026-11-16T08:20:20.000Z",
+      "domain": "news.google.com"
+    },
+    {
+      "id": 12,
+      "title": "On sait enfin pourquoi les personnes TDAH ont du mal à arriver à l’heure - Le Nouvel Obs",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVURlTDhoeXVYd09TQlVrR2h6SDRFRHhuWkUwTTQ0N3ZIVFFVUko1NlZwNGI5YzFZSV84YnNYNFVlaVZZUVo2M016Y0tSeHljMTR2MnI5bjg0XzNYdmdxVDhBOHpaRGVURXRaZHhjaGdzSVJXWXJZb0xRVFp0TmRnS2trRlQxdzNramVFcXZjMGdrQXZFOTVBN0tnbWhaQ1pTUXo4ci1ydEk4TkRjN3hPNzZwYURJeVhmeFhlM1JyZFFuRDJOTE1tSmxHQQ?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxQVURlTDhoeXVYd09TQlVrR2h6SDRFRHhuWkUwTTQ0N3ZIVFFVUko1NlZwNGI5YzFZSV84YnNYNFVlaVZZUVo2M016Y0tSeHljMTR2MnI5bjg0XzNYdmdxVDhBOHpaRGVURXRaZHhjaGdzSVJXWXJZb0xRVFp0TmRnS2trRlQxdzNramVFcXZjMGdrQXZFOTVBN0tnbWhaQ1pTUXo4ci1ydEk4TkRjN3hPNzZwYURJeVhmeF",
+      "source": "Google News — TDAH",
+      "lang": "FR",
+      "icon": "🇫🇷",
+      "date": "2026-11-16T07:00:10.000Z",
+      "domain": "news.google.com"
+    },
+    {
+      "id": 13,
+      "title": "Is an autism or ADHD diagnosis key to helping people? - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPb2ZLcDJBLUVaU2JOSzAxSzVEbUM0aWZVcFU1UEVMMWdJdnFhWmpyNmRfUWhaZWxjV0puZTV4NnFHS2pGM0FEUy1xZFl4NHZ6ZFpPVzlBR3ZTVE0?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPb2ZLcDJBLUVaU2JOSzAxSzVEbUM0aWZVcFU1UEVMMWdJdnFhWmpyNmRfUWhaZWxjV0puZTV4NnFHS2pGM0FEUy1xZFl4NHZ6ZFpPVzlBR3ZTVE0?oc=5\" target=\"_blank\">Is an autism or ADHD diagnosis key to helping people?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBC</font>",
+      "source": "Google News — ADHD",
+      "lang": "EN",
+      "icon": "🔍",
+      "date": "2026-11-16T06:28:37.000Z",
+      "domain": "news.google.com"
+    },
+    {
+      "id": 14,
+      "title": "Young Adults with ADHD Exhibit Distinct Breathing Patterns That Medication Alters - Bioengineer.org",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT1poS21ydG1MV0FlcnNNN0lkcTNLbktBV0l4WlhpN001M2c2NTNKSldNaWg2YW1keXlfaGFqYzRQcEl1MmduRVFDalZQeDVoVlY0VHoxRGN3LVZWRnM2QS1zMmxQa2ZFVk9WZXRLWEFoMlJRcGE0RTBFbnJ5V1JfalRlTUVhUnFrZmNJVUpRZWRjc2F0Q3FHcVRPZ1pnQUpHNDlDSGZSSmQwdw?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT1poS21ydG1MV0FlcnNNN0lkcTNLbktBV0l4WlhpN001M2c2NTNKSldNaWg2YW1keXlfaGFqYzRQcEl1MmduRVFDalZQeDVoVlY0VHoxRGN3LVZWRnM2QS1zMmxQa2ZFVk9WZXRLWEFoMlJRcGE0RTBFbnJ5V1JfalRlTUVhUnFrZmNJVUpRZWRjc2F0Q3FHcVRPZ1pnQUpHNDlDSGZSSmQwdw?oc=5\" target=\"_blan",
+      "source": "Google News — ADHD Research",
+      "lang": "EN",
+      "icon": "🔬",
+      "date": "2026-11-15T21:05:34.000Z",
+      "domain": "news.google.com"
+    },
+    {
+      "id": 15,
+      "title": "TDAH et anxiété : Stanford identifie 3 profils cérébraux associés à des symptômes différents grâce à l'IA et à des IRM - Science et vie",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQSDdsc1dyb2hQdmw3YndOcUNJZlo1UmxYNlZGUHkxbF8tMk9YcDlDRG15Q0VtQVRWcWFVVjlkbm5kQUdUS0R0SVNLOXgzOHhRenlYNWlmdVFUSGV2Um50bjEzRUtxYTRFdHByQW9Ka09qNE1QOUhFcUoybWoyUEEzc0QxU3lqdXBsX3kxbkdWbENXNUFyX0pJd0V3Q1FTRzV3OC1sLTNvZEE2UWFsOTJmX3d1Q3o0a3lKVnpsNk83b0ZQOTJHWkluV3lySnM1ZWdWMllMRFBKbXdabTlyVEhtM3ZKbHRCdzR4RmhnLTlwbWxVU1FTX19fZ09Dd29KM1FPeG9V?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMigwJBVV95cUxQSDdsc1dyb2hQdmw3YndOcUNJZlo1UmxYNlZGUHkxbF8tMk9YcDlDRG15Q0VtQVRWcWFVVjlkbm5kQUdUS0R0SVNLOXgzOHhRenlYNWlmdVFUSGV2Um50bjEzRUtxYTRFdHByQW9Ka09qNE1QOUhFcUoybWoyUEEzc0QxU3lqdXBsX3kxbkdWbENXNUFyX0pJd0V3Q1FTRzV3OC1sLTNvZEE2UWFsOTJmX3d1Q3o0a3lKVn",
+      "source": "Google News — TDAH",
+      "lang": "FR",
+      "icon": "🇫🇷",
+      "date": "2026-11-15T20:00:30.000Z",
+      "domain": "news.google.com"
+    },
+    {
+      "id": 16,
+      "title": "ADHD reform needs GP training and Medicare support, study finds - UQ News",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQXNlMGJ1VmxEUUlNS01KWlZFTnJhN052QUJpQ3NiYmdjblJVX2RZZ193WGliV09ONl9Ud2toXzRlRjdwMUwxRk9YbDJ0UUxmSEdnRTV0ckltUEhRZFhmZmlQMW1WWFVtMVNIQU5iNTJwbjFLbUVQZ1daUzJxZGJnc2QzeGN2N1NHWTFZV2VYSnFHdUJnaWVCUA?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQQXNlMGJ1VmxEUUlNS01KWlZFTnJhN052QUJpQ3NiYmdjblJVX2RZZ193WGliV09ONl9Ud2toXzRlRjdwMUwxRk9YbDJ0UUxmSEdnRTV0ckltUEhRZFhmZmlQMW1WWFVtMVNIQU5iNTJwbjFLbUVQZ1daUzJxZGJnc2QzeGN2N1NHWTFZV2VYSnFHdUJnaWVCUA?oc=5\" target=\"_blank\">ADHD reform needs GP ",
+      "source": "Google News — ADHD Research",
+      "lang": "EN",
+      "icon": "🔬",
+      "date": "2026-11-15T20:00:00.000Z",
+      "domain": "news.google.com"
+    },
+    {
+      "id": 17,
+      "title": "What’s the link between ADHD medication and psychosis? - The Conversation",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMHFZVVpNMkV4dDBuT3p1Z1JrRVJ0djZTRnU5U2RCYnpsN2VRVVdVVFFvUjBHQ1F5QW1mSzlYVVMzMkpHSTRneEhGa2ZNNENmc3FmS2YtckdFRzFramFrS1I3cGdIOEZBNVpIazBkdVQwRl9hX2c0aFB3R0ZfM1U1X0lQUXRRV0pnTFlUV3laUTQ?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQMHFZVVpNMkV4dDBuT3p1Z1JrRVJ0djZTRnU5U2RCYnpsN2VRVVdVVFFvUjBHQ1F5QW1mSzlYVVMzMkpHSTRneEhGa2ZNNENmc3FmS2YtckdFRzFramFrS1I3cGdIOEZBNVpIazBkdVQwRl9hX2c0aFB3R0ZfM1U1X0lQUXRRV0pnTFlUV3laUTQ?oc=5\" target=\"_blank\">What’s the link between ADHD med",
+      "source": "Google News — ADHD",
+      "lang": "EN",
+      "icon": "🔍",
+      "date": "2026-11-15T17:25:44.000Z",
+      "domain": "news.google.com"
+    },
+    {
+      "id": 18,
       "title": "The common conditions mistaken for ADHD – and how to tell the difference - The Telegraph",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTC1FR2RtTzh1YURVSUtEQ21XZFNPZV9VcHpKWkFRWktsZEFpWEdwU1FvNUZtUW5XLWg3UVllM3FJU09NQUFCVEdzcjE3NVVsY3RDV2ZsWWZDY0wtV203VjRORWV3ckd1WjhFekw5N21GYTlpVDRSZzE5REQ1OEpYTl9qRVNSRHpnMXdkZ2N2ck9OLVdNTWgyU3JwSzNiVnpDMGx6LWxaRnBlY1FVanFGZXpLTQ?oc=5",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPTC1FR2RtTzh1YURVSUtEQ21XZFNPZV9VcHpKWkFRWktsZEFpWEdwU1FvNUZtUW5XLWg3UVllM3FJU09NQUFCVEdzcjE3NVVsY3RDV2ZsWWZDY0wtV203VjRORWV3ckd1WjhFekw5N21GYTlpVDRSZzE5REQ1OEpYTl9qRVNSRHpnMXdkZ2N2ck9OLVdNTWgyU3JwSzNiVnpDMGx6LWxaRnBlY1FVanFGZXpLTQ?oc=5\" t",
@@ -15,40 +202,7 @@
       "domain": "news.google.com"
     },
     {
-      "id": 2,
-      "title": "New study shows what does and doesn’t work for ADHD kids - NZ Herald",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHZJSlo4cHRTS0k5bkJ2T1hReVVfYWg5R3hmdkVqSTlta0hMNkJxSnNQSWwwZzNNcTVnRnp2SU1OcTRjMEZyQXBqRFRqbW9TdW8tb2tqNkdDU2lmTEJMcXEyOVJoNkdEY2d0SGxGQ0RwWkVsREZPNWE1YV9oZDE5YVhocTNVZ2Nob2JGUmtNNDVndjNFYW9NV01OZmkzTG5PWnNSTUtSRFNOVUdJSnpPdDB3Yw?oc=5",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHZJSlo4cHRTS0k5bkJ2T1hReVVfYWg5R3hmdkVqSTlta0hMNkJxSnNQSWwwZzNNcTVnRnp2SU1OcTRjMEZyQXBqRFRqbW9TdW8tb2tqNkdDU2lmTEJMcXEyOVJoNkdEY2d0SGxGQ0RwWkVsREZPNWE1YV9oZDE5YVhocTNVZ2Nob2JGUmtNNDVndjNFYW9NV01OZmkzTG5PWnNSTUtSRFNOVUdJSnpPdDB3Yw?oc=5\" t",
-      "source": "Google News — ADHD Research",
-      "lang": "EN",
-      "icon": "🔬",
-      "date": "2026-11-15T03:43:22.000Z",
-      "domain": "news.google.com"
-    },
-    {
-      "id": 3,
-      "title": "Is the ADHD tax real? Experts say yes, and share 5 ways to rein it in - AFRO News",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdVdGdWdycmNrckxMSlpYZmdhYy1jTnlXel9LQTdqN0hBX3R4ZXJzQVhrR2JkYktGaWxHUmxKWUJwMGJZNnJMb05tQkhTcnRNMGF2ZUZyeEZLb0d1U1Q3c2JFMVdaWnpRQWdMM0lNc0M1SlZYWFo0d0o1Nk1LUUUxSWV2XzVCUUpZVGhrekFNeTRzVUp3a2o3d0xFdm1RR0RwNWhBZjVfLV8?oc=5",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdVdGdWdycmNrckxMSlpYZmdhYy1jTnlXel9LQTdqN0hBX3R4ZXJzQVhrR2JkYktGaWxHUmxKWUJwMGJZNnJMb05tQkhTcnRNMGF2ZUZyeEZLb0d1U1Q3c2JFMVdaWnpRQWdMM0lNc0M1SlZYWFo0d0o1Nk1LUUUxSWV2XzVCUUpZVGhrekFNeTRzVUp3a2o3d0xFdm1RR0RwNWhBZjVfLV8?oc=5\" target=\"_blank\">",
-      "source": "Google News — ADHD",
-      "lang": "EN",
-      "icon": "🔍",
-      "date": "2026-11-15T00:36:20.000Z",
-      "domain": "news.google.com"
-    },
-    {
-      "id": 4,
-      "title": "Couple with Autism and ADHD Find Passion Cleaning Filthy Street Signs - Good News Network",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdlRscHp3d0hHUmdPaFB5MHVzT1J2NEF6ZGxBa282VnBXQVkwWEMweTdzdktOMDFEQnRUbWFta3MtcmpaLXJoMVZIRFA5a1liTDRJREhJeGhtQ291NmZOOFlfNW1UUUJYWkNlZXdQUWVNQ2QxaXlJNmRCLTVjMGlKR0FkR3RPRmxGMjFqUl85OHlXaVFJb3YtV1VzcVRHTWg0ZXBEYQ?oc=5",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQdlRscHp3d0hHUmdPaFB5MHVzT1J2NEF6ZGxBa282VnBXQVkwWEMweTdzdktOMDFEQnRUbWFta3MtcmpaLXJoMVZIRFA5a1liTDRJREhJeGhtQ291NmZOOFlfNW1UUUJYWkNlZXdQUWVNQ2QxaXlJNmRCLTVjMGlKR0FkR3RPRmxGMjFqUl85OHlXaVFJb3YtV1VzcVRHTWg0ZXBEYQ?oc=5\" target=\"_blank\">Coupl",
-      "source": "Google News — ADHD",
-      "lang": "EN",
-      "icon": "🔍",
-      "date": "2026-11-14T18:56:02.000Z",
-      "domain": "news.google.com"
-    },
-    {
-      "id": 5,
+      "id": 19,
       "title": "ADHD's effects on breathing, perception and behavior - Medical Xpress",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMUpFUGFFdzVXSENTVUZDUW5HZVppZTdOc3pNZy1mSlNETE5waGdTRjBGQ2FvcWU0VzZsYVRkbmNBYXNLRkpxZWs4ak44WUxBZmFyVlJ5Y21jRU5JZ2x5VHZ0eW9NbTJqUFVDZXBseFdNZENmd2ZZUEZiRlF1TDlIWGZR?oc=5",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxNMUpFUGFFdzVXSENTVUZDUW5HZVppZTdOc3pNZy1mSlNETE5waGdTRjBGQ2FvcWU0VzZsYVRkbmNBYXNLRkpxZWs4ak44WUxBZmFyVlJ5Y21jRU5JZ2x5VHZ0eW9NbTJqUFVDZXBseFdNZENmd2ZZUEZiRlF1TDlIWGZR?oc=5\" target=\"_blank\">ADHD's effects on breathing, perception and behavio",
@@ -59,18 +213,7 @@
       "domain": "news.google.com"
     },
     {
-      "id": 6,
-      "title": "\"Ce n'est pas qu'une histoire de TDAH\" : les élèves en décrochage scolaire auraient ce trait psychologique commun, selon un neuroscientifique - Psychologies.com",
-      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOcjdMeFF5NVI1Zmd1WTBHTzBndHZYVTBtWnMtQmpJc1dSRGpRdW5lQkpxY1pkaW1XdzcwRVNIcmJ5Q194aWRrRWk5S2E4S05OR2huMk1qajBRNUc1WWpoZGw2WktZUnFWMEpBa0ZFMmE3RzJYRkxtdU1MV2ZpVWk2Zzd6d1FycGtCNnMwRzRTVnNtUUw5ejhiRnFHSEpjTzVnOW1Bdm1JYV85Q3VNaWw4MkI2VzF3UHBYbWYyTjRVaGtMZThadXAzNGZtVV9IbHFhUEZESzFYTFU4UHA1enB6eUFvM1kxbXhrUk9ha3FVLWdfMloyV2ZKQ1dlZHBUTENmenhQRVdXT0dwWW9tS05BeFp2aTNhdw?oc=5",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMilgJBVV95cUxOcjdMeFF5NVI1Zmd1WTBHTzBndHZYVTBtWnMtQmpJc1dSRGpRdW5lQkpxY1pkaW1XdzcwRVNIcmJ5Q194aWRrRWk5S2E4S05OR2huMk1qajBRNUc1WWpoZGw2WktZUnFWMEpBa0ZFMmE3RzJYRkxtdU1MV2ZpVWk2Zzd6d1FycGtCNnMwRzRTVnNtUUw5ejhiRnFHSEpjTzVnOW1Bdm1JYV85Q3VNaWw4MkI2VzF3UHBYbW",
-      "source": "Google News — TDAH",
-      "lang": "FR",
-      "icon": "🇫🇷",
-      "date": "2026-11-14T13:03:00.000Z",
-      "domain": "news.google.com"
-    },
-    {
-      "id": 7,
+      "id": 20,
       "title": "En Corée du Sud, des médicaments contre le TDAH prescrits pour booster les performances scolaires - Libération",
       "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNN2V5MjlndlZ3Mlk3SWx1Y1FxeGlFaTFvNmxsM19fdmlvNk81S1VLQmRVTWE2dmQ5ejR6cWdWOU1WZzdBdUxPMlUtcHZXNFVJMFk1amJpN255aGl1YzZfUTQwNU9TN0tHcmdjMk5OWWJLS1IxOURZaVdrRjhSY0xJN3Fmc29WN3BqOTBRSjg5UUdDcFNRd1lBTFB3c21NYWcwbzQzZ0o5endJb3hpc2dBSl9VSW5TT1RCZVJQdGx2RTI5YXdiQ2dEYjBqb2ZIcW9GU0lxNHN2YkVkRkdzcHJNclNMNEcwd05YS05fT0w0eUNsY010ZXhScW1EN2F1WUhSYjZ5XzVObDNuOHd6NENhenFHX2RjSWM?oc=5",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMilwJBVV95cUxNN2V5MjlndlZ3Mlk3SWx1Y1FxeGlFaTFvNmxsM19fdmlvNk81S1VLQmRVTWE2dmQ5ejR6cWdWOU1WZzdBdUxPMlUtcHZXNFVJMFk1amJpN255aGl1YzZfUTQwNU9TN0tHcmdjMk5OWWJLS1IxOURZaVdrRjhSY0xJN3Fmc29WN3BqOTBRSjg5UUdDcFNRd1lBTFB3c21NYWcwbzQzZ0o5endJb3hpc2dBSl9VSW5TT1RCZV",
@@ -81,18 +224,18 @@
       "domain": "news.google.com"
     },
     {
-      "id": 8,
+      "id": 21,
       "title": "Common classroom accommodations fail to improve outcomes for children with ADHD - News-Medical",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcUE1MUJtd0ZhWjJCcjVwQVlfZVpCcE96ZmtQS21YMVJvRTZHWnJMZi1wVzgzekJNYzBiU0I2YzFMV0FlYnlEN214c3YzYkxQQkxlNGItRGp6RFUzWFFRUktZaXIwYWM4Ym1XRUp3VDFqMnV0N1lJWGx2U1k4Q0lTM0puLWNRQkFLSUhUaEFuUGdUbGYyckg4djJCNGltTnZoME1sOVJSMUlaS2J0dUdtQzNweTNqdGllQkFUTkVmZDVkLWE3U3c?oc=5",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxNcUE1MUJtd0ZhWjJCcjVwQVlfZVpCcE96ZmtQS21YMVJvRTZHWnJMZi1wVzgzekJNYzBiU0I2YzFMV0FlYnlEN214c3YzYkxQQkxlNGItRGp6RFUzWFFRUktZaXIwYWM4Ym1XRUp3VDFqMnV0N1lJWGx2U1k4Q0lTM0puLWNRQkFLSUhUaEFuUGdUbGYyckg4djJCNGltTnZoME1sOVJSMUlaS2J0dUdtQzNweTNqdGllQk",
-      "source": "Google News — ADHD Research",
+      "source": "Google News — ADHD",
       "lang": "EN",
-      "icon": "🔬",
+      "icon": "🔍",
       "date": "2026-11-14T02:49:00.000Z",
       "domain": "news.google.com"
     },
     {
-      "id": 9,
+      "id": 22,
       "title": "Modified interventions will help students with ADHD more than current programs, FIU study finds - WSVN",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNN1FTNlBubUZwNzZITFJ4OXltLWd1OF94XzdnV2w1cmpwWFU2dDNJb25Pb0lqc1NtS0t6S205U2lJQ3BoWG5ZWTdYY3NDQTFVbzZRLTNIaWpsMWN3MlplTHhaSXFpOUxpZ3FlWlNGUEhyb1RadHpxcEpQVll4MHd6Vk5ZQXRlLXpFOHpZ?oc=5",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxNN1FTNlBubUZwNzZITFJ4OXltLWd1OF94XzdnV2w1cmpwWFU2dDNJb25Pb0lqc1NtS0t6S205U2lJQ3BoWG5ZWTdYY3NDQTFVbzZRLTNIaWpsMWN3MlplTHhaSXFpOUxpZ3FlWlNGUEhyb1RadHpxcEpQVll4MHd6Vk5ZQXRlLXpFOHpZ?oc=5\" target=\"_blank\">Modified interventions will help studen",
@@ -103,18 +246,7 @@
       "domain": "news.google.com"
     },
     {
-      "id": 10,
-      "title": "Common ADHD classroom accommodations don't improve student performance, FIU study finds - EurekAlert!",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vX19KODMyZmNpY2hsM1BFVDV6aUZncTNWOUNWMzR2VVZYYUtNZVdPZ09GallDMi1WOUpNX2FWWmhta1NpMkplVF9qemJpQmdtVm85a2NhR3I2dHR5?oc=5",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vX19KODMyZmNpY2hsM1BFVDV6aUZncTNWOUNWMzR2VVZYYUtNZVdPZ09GallDMi1WOUpNX2FWWmhta1NpMkplVF9qemJpQmdtVm85a2NhR3I2dHR5?oc=5\" target=\"_blank\">Common ADHD classroom accommodations don't improve student performance, FIU study finds</a>&nbsp;&nbsp;",
-      "source": "Google News — ADHD",
-      "lang": "EN",
-      "icon": "🔍",
-      "date": "2026-11-13T22:37:12.000Z",
-      "domain": "news.google.com"
-    },
-    {
-      "id": 11,
+      "id": 23,
       "title": "Common ADHD classroom accommodations may not help students succeed, study finds - Phys.org",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOM3gzTGlTZWNWdjZzNkMyT0JIbjFlc2F2cmxlbkI2RFd0QTM4VGtvSXI4SElRZHVBbjZKekx0NE52dkE3Uld4V2FWSUNLd2p4Q3Q2YXRtRGJfZmFDY1kwdGNDbXJjZ0NxV21Bc2NUUC13elRIRXhhVjV0ZnRHYmtRVjduNFRaM1k?oc=5",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxOM3gzTGlTZWNWdjZzNkMyT0JIbjFlc2F2cmxlbkI2RFd0QTM4VGtvSXI4SElRZHVBbjZKekx0NE52dkE3Uld4V2FWSUNLd2p4Q3Q2YXRtRGJfZmFDY1kwdGNDbXJjZ0NxV21Bc2NUUC13elRIRXhhVjV0ZnRHYmtRVjduNFRaM1k?oc=5\" target=\"_blank\">Common ADHD classroom accommodations may not",
@@ -125,18 +257,7 @@
       "domain": "news.google.com"
     },
     {
-      "id": 12,
-      "title": "ADHD is linked to higher death rates from suicide, injury and illness - Earth.com",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUHlhVXZwVUx4b1ZOdGFkbWE2WkdLWEE1dkkzQkZHbjdCR3I0NVZ6THBBT2pvbTQxVzdxZ3pKZENQNFBJUVhELVAtZ0tydFlwaGNXTkkyMHdCcll0d1BEQnFsbHBDVjl4c2x1aUFrY01YOVlqNENCZWM5YUtNY3hCLVQtTWJaMG1aajlEVGFNSjJ4b0RYLVNRXzVFY2JvUkRkSGVR?oc=5",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNUHlhVXZwVUx4b1ZOdGFkbWE2WkdLWEE1dkkzQkZHbjdCR3I0NVZ6THBBT2pvbTQxVzdxZ3pKZENQNFBJUVhELVAtZ0tydFlwaGNXTkkyMHdCcll0d1BEQnFsbHBDVjl4c2x1aUFrY01YOVlqNENCZWM5YUtNY3hCLVQtTWJaMG1aajlEVGFNSjJ4b0RYLVNRXzVFY2JvUkRkSGVR?oc=5\" target=\"_blank\">ADHD is",
-      "source": "Google News — ADHD Research",
-      "lang": "EN",
-      "icon": "🔬",
-      "date": "2026-11-13T19:30:55.000Z",
-      "domain": "news.google.com"
-    },
-    {
-      "id": 13,
+      "id": 24,
       "title": "How Kindness Unlocks Happiness In Our Brains",
       "link": "https://www.additudemag.com/being-kind-unlocks-happiness-in-adhd-brains/",
       "description": null,
@@ -147,7 +268,7 @@
       "domain": "additudemag.com"
     },
     {
-      "id": 14,
+      "id": 25,
       "title": "Study: Three Distinct Brain Biotypes Found in Kids with ADHD, Anxiety - Labcompare",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaWdNYURLcXBfYUJZNFZ3X3VlYzVNS21GdC15TGh1QXpMTk03S2Rzb1VEZGpEMklsRGlFdTBfWllIOVVsaWI5aHp3UTdGNWVBVWstYzIyQXV0YUZ3eElWR1hVQXhwQV9xdnBjaGdKWHdXenpTa29FcEFrYUZfbDFrbnZYZHRGVFFyYkwta01ZY2xldkd1aWoxZ3FIQ1hrS0dWVV9FLXNVNjFJcmhkNHh5aQ?oc=5",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNaWdNYURLcXBfYUJZNFZ3X3VlYzVNS21GdC15TGh1QXpMTk03S2Rzb1VEZGpEMklsRGlFdTBfWllIOVVsaWI5aHp3UTdGNWVBVWstYzIyQXV0YUZ3eElWR1hVQXhwQV9xdnBjaGdKWHdXenpTa29FcEFrYUZfbDFrbnZYZHRGVFFyYkwta01ZY2xldkd1aWoxZ3FIQ1hrS0dWVV9FLXNVNjFJcmhkNHh5aQ?oc=5\" targe",
@@ -158,7 +279,7 @@
       "domain": "news.google.com"
     },
     {
-      "id": 15,
+      "id": 26,
       "title": "Quatre choses à savoir sur les évaluations pour le TDAH - La Presse",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQME9WVmsyRjJQYkF2TFZMb2kybXFmNmhOM3BxdVVrQkZXYVZMWlhuVHlQdGRlX2Z2cWpBbDlGQnlXN3dZWlpvWmZVVGN0bTFQc3B2b19fbDNLeEVFeDBkNTlyVjNLRjFHc3NNa0JJbWhreGRscTdKVjZrX1cwai1zX21Bd1FFVThpVjM1NnA0dVUyclpfRVhabnc3Zi1fdDAyd3NJV1U5NFN1Sm9X?oc=5",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQME9WVmsyRjJQYkF2TFZMb2kybXFmNmhOM3BxdVVrQkZXYVZMWlhuVHlQdGRlX2Z2cWpBbDlGQnlXN3dZWlpvWmZVVGN0bTFQc3B2b19fbDNLeEVFeDBkNTlyVjNLRjFHc3NNa0JJbWhreGRscTdKVjZrX1cwai1zX21Bd1FFVThpVjM1NnA0dVUyclpfRVhabnc3Zi1fdDAyd3NJV1U5NFN1Sm9X?oc=5\" target=\"_bl",
@@ -169,29 +290,40 @@
       "domain": "news.google.com"
     },
     {
-      "id": 16,
-      "title": "TDAH: y a-t-il surdiagnostic? Oui! - Le Quotidien",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUmhaSHZSSHMzYVdPXzJwNlR4akl6RUhfdmFaMy1lMmNJaWJwekNnN1Vzd0M3bEtHTmZCeUtFaUJJS01YMFlfVm5RNzI1VXhRR2p1VG4zTHdXYmxod3dxSVpWa3pCV3ZsOFUtcmlFSl92Q2FUbS1mOVVJTlBaTVFDbUZlT2paWmJiRGpEek5xekRWWlAxS3cteG10RDhrUjVLbzhNTTV4Uk12cEp5Y29jbkF0Y1lGT2JTNEJyQkkxTjJSUQ?oc=5",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUmhaSHZSSHMzYVdPXzJwNlR4akl6RUhfdmFaMy1lMmNJaWJwekNnN1Vzd0M3bEtHTmZCeUtFaUJJS01YMFlfVm5RNzI1VXhRR2p1VG4zTHdXYmxod3dxSVpWa3pCV3ZsOFUtcmlFSl92Q2FUbS1mOVVJTlBaTVFDbUZlT2paWmJiRGpEek5xekRWWlAxS3cteG10RDhrUjVLbzhNTTV4Uk12cEp5Y29jbkF0Y1lGT2JTNE",
-      "source": "Google News — TDAH",
-      "lang": "FR",
-      "icon": "🇫🇷",
-      "date": "2026-11-12T20:57:00.000Z",
+      "id": 27,
+      "title": "Joshua Stott, Ph.D., discusses why ADHD mortality risk is modifiable - Managed Healthcare Executive",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkhkcHRXR0ZUNGl2am8yZ2JLTi1sYVVITXN3OVdFeFpHUUVENVRJeWN5NXNnQnVqcHVvZnlJbk9sSzFfdHdKZTZZM1hUS1NQZWsyQXY1RDE1SEI4WVgtS250Y01sSGRjY0NJLTExSVhiUVI0eU85aV9aWHBUY3I2eTJsRzcwc0N3VkhmTGhBdzluUWVxNFgtTFN5SzB5bVJNRW9hX0V4RHROS1JyMlRub3RPYw?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkhkcHRXR0ZUNGl2am8yZ2JLTi1sYVVITXN3OVdFeFpHUUVENVRJeWN5NXNnQnVqcHVvZnlJbk9sSzFfdHdKZTZZM1hUS1NQZWsyQXY1RDE1SEI4WVgtS250Y01sSGRjY0NJLTExSVhiUVI0eU85aV9aWHBUY3I2eTJsRzcwc0N3VkhmTGhBdzluUWVxNFgtTFN5SzB5bVJNRW9hX0V4RHROS1JyMlRub3RPYw?oc=5\" t",
+      "source": "Google News — ADHD Research",
+      "lang": "EN",
+      "icon": "🔬",
+      "date": "2026-11-12T21:39:47.000Z",
       "domain": "news.google.com"
     },
     {
-      "id": 17,
+      "id": 28,
       "title": "Not all sports help the brain in the same way. This is what may be best for ADHD. - The Washington Post",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNN014dWZwb2tac1hJQThvMjBhY0lROXVOdy1FT0toWkRBQlJhM3JoN2xUWG5OQmszdUhYNUduckI0Y0RxSm9hSEdJTE1fZ19jWk50UWhkY2dYc2Z5d1d0bWFieGxXRFE2WjFXalk3TWtKeEtweFUxZ2c3ZVZNYkZVcktTTndRWHR4Sm45S2h0RW1DX2ZUYW1TMi1HSDIzVnFReFE?oc=5",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNN014dWZwb2tac1hJQThvMjBhY0lROXVOdy1FT0toWkRBQlJhM3JoN2xUWG5OQmszdUhYNUduckI0Y0RxSm9hSEdJTE1fZ19jWk50UWhkY2dYc2Z5d1d0bWFieGxXRFE2WjFXalk3TWtKeEtweFUxZ2c3ZVZNYkZVcktTTndRWHR4Sm45S2h0RW1DX2ZUYW1TMi1HSDIzVnFReFE?oc=5\" target=\"_blank\">Not all ",
-      "source": "Google News — ADHD",
+      "source": "Google News — ADHD Research",
       "lang": "EN",
-      "icon": "🔍",
+      "icon": "🔬",
       "date": "2026-11-12T18:00:00.000Z",
       "domain": "news.google.com"
     },
     {
-      "id": 18,
+      "id": 29,
+      "title": "Could your stomachaches be linked to ADHD? What new research says - Caledonian Record",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPbk9qb2RjSWpEdXZSOEs2ekRueUY2VDFrTnQ3YmNUWDIzMWpDQVp1YVU1VTdyVzl2M3RfM1hJbzdKU1JacFE2bV82NWwtSzdPd0hRcjVIOTM3Yk1MQXhsdGdvZUdmQ01oaEVYWmN6MXZYLUc5bmlTSXBSbExkaXNmRUJEdjBhek1kaXR0ZnBnbVpLdWs1M0MwSXo2OGFnTnhTa1J3b0lHMGZiVUtMZGdWb2IySkx5d0tPbHhpLXcwcV90M2JZVzY5eHB3VVVQbGZMOEdSM2F5UnFWckhCM2xZb2otQzBDM3Q0Wjd2SDZzcHk0dlpCSGc?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxPbk9qb2RjSWpEdXZSOEs2ekRueUY2VDFrTnQ3YmNUWDIzMWpDQVp1YVU1VTdyVzl2M3RfM1hJbzdKU1JacFE2bV82NWwtSzdPd0hRcjVIOTM3Yk1MQXhsdGdvZUdmQ01oaEVYWmN6MXZYLUc5bmlTSXBSbExkaXNmRUJEdjBhek1kaXR0ZnBnbVpLdWs1M0MwSXo2OGFnTnhTa1J3b0lHMGZiVUtMZGdWb2IySkx5d0tPbH",
+      "source": "Google News — ADHD Research",
+      "lang": "EN",
+      "icon": "🔬",
+      "date": "2026-11-12T15:55:04.000Z",
+      "domain": "news.google.com"
+    },
+    {
+      "id": 30,
       "title": "When Your Body’s Operating System Glitches",
       "link": "https://www.additudemag.com/pots-dysautonomia-adhd/",
       "description": null,
@@ -200,138 +332,6 @@
       "icon": "📰",
       "date": "2026-11-12T10:26:15.000Z",
       "domain": "additudemag.com"
-    },
-    {
-      "id": 19,
-      "title": "Spike in ADHD, Autism Diagnoses Driven by Broader Recognition, Understanding",
-      "link": "https://www.additudemag.com/adhd-autism-overlapping-symptoms-diagnosis/",
-      "description": null,
-      "source": "ADDitude Magazine",
-      "lang": "EN",
-      "icon": "📰",
-      "date": "2026-11-11T22:45:40.000Z",
-      "domain": "additudemag.com"
-    },
-    {
-      "id": 20,
-      "title": "Q: “Are My Child’s Tummy Aches a Sign of Stress?”",
-      "link": "https://www.additudemag.com/child-belly-pain-anxiety-stress-causes/",
-      "description": null,
-      "source": "ADDitude Magazine",
-      "lang": "EN",
-      "icon": "📰",
-      "date": "2026-11-11T09:52:17.000Z",
-      "domain": "additudemag.com"
-    },
-    {
-      "id": 21,
-      "title": "Three brain biotypes found in Stanford Medicine-led study of kids with ADHD, anxiety - Stanford Medicine",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBuaHEtaHg3dG92OXNOMElpTVM3WWdvM0EyZGFrSjRNcWt2OEl3QW9pREtScDdoYmM3UjdvYWZBc0gycFc5cHR3NU1wa0RscU9XRGh1dzBNeGZ0WTE0dVhscy1xczNGUnV0S1Z3ZFozVzFMX2c?oc=5",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFBuaHEtaHg3dG92OXNOMElpTVM3WWdvM0EyZGFrSjRNcWt2OEl3QW9pREtScDdoYmM3UjdvYWZBc0gycFc5cHR3NU1wa0RscU9XRGh1dzBNeGZ0WTE0dVhscy1xczNGUnV0S1Z3ZFozVzFMX2c?oc=5\" target=\"_blank\">Three brain biotypes found in Stanford Medicine-led study of kids with A",
-      "source": "Google News — ADHD",
-      "lang": "EN",
-      "icon": "🔍",
-      "date": "2026-11-11T00:29:56.000Z",
-      "domain": "news.google.com"
-    },
-    {
-      "id": 22,
-      "title": "Study links ADHD to NYC’s deadly subway surfing trend - Gothamist",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQXzVaM3l4ZmpjSWJSZmRkYlM1MGdxMnM3dTB1VUM0MmQwTVUtZ1NFNDNJdGJQWGpaeWtnT3Uwb29ZY1pMOXJPN3pQa1Y0ZVpoWjllYUhfUVZpUjQ3ci1UQzRIeXdNYUdMWmJ0VU1nWXFNSGpyaUxiZUU0ektfM2NibWtLRXpodw?oc=5",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxQXzVaM3l4ZmpjSWJSZmRkYlM1MGdxMnM3dTB1VUM0MmQwTVUtZ1NFNDNJdGJQWGpaeWtnT3Uwb29ZY1pMOXJPN3pQa1Y0ZVpoWjllYUhfUVZpUjQ3ci1UQzRIeXdNYUdMWmJ0VU1nWXFNSGpyaUxiZUU0ektfM2NibWtLRXpodw?oc=5\" target=\"_blank\">Study links ADHD to NYC’s deadly subway surfi",
-      "source": "Google News — ADHD Research",
-      "lang": "EN",
-      "icon": "🔬",
-      "date": "2026-11-10T20:16:13.000Z",
-      "domain": "news.google.com"
-    },
-    {
-      "id": 23,
-      "title": "TDAH : XURTA désormais remboursable sous conditions - VIDAL",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRkNSMDlsUTBaZy0tVnNRVkh3a2pCb0tNMkk4NThvbUNFYlpxLV9KU1BKNDQtRkZQYzh1YkpZSlR5YTREMm9KT1J5cnJtTU9GVnRIdUtCN1I2TGp4TEt6eW5Xa28xckJXRDdtZkJUUXQ3b19tNzhVeHlTcmJQSG1Td2IwZEpuN2xUVUYzWkNhZHk4QUtiUk00?oc=5",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNRkNSMDlsUTBaZy0tVnNRVkh3a2pCb0tNMkk4NThvbUNFYlpxLV9KU1BKNDQtRkZQYzh1YkpZSlR5YTREMm9KT1J5cnJtTU9GVnRIdUtCN1I2TGp4TEt6eW5Xa28xckJXRDdtZkJUUXQ3b19tNzhVeHlTcmJQSG1Td2IwZEpuN2xUVUYzWkNhZHk4QUtiUk00?oc=5\" target=\"_blank\">TDAH : XURTA désormais ",
-      "source": "Google News — TDAH",
-      "lang": "FR",
-      "icon": "🇫🇷",
-      "date": "2026-11-10T14:02:43.000Z",
-      "domain": "news.google.com"
-    },
-    {
-      "id": 24,
-      "title": "Q: “My Spouse Complains About My ADHD Constantly!”",
-      "link": "https://www.additudemag.com/honest-conversation-help-spouse-understand-adhd/",
-      "description": null,
-      "source": "ADDitude Magazine",
-      "lang": "EN",
-      "icon": "📰",
-      "date": "2026-11-10T10:24:05.000Z",
-      "domain": "additudemag.com"
-    },
-    {
-      "id": 25,
-      "title": "ADHD symptoms may reflect a brain shifting toward overly synchronized activity, study suggests - PsyPost",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNODUwYkM4elFCemk0UkZjZU16djZHNl84WlJFcWxNUzhZcHdfV2hRVXhDUlU1Wm42Yzlrdy1xMThDb3dCcU5RS3d4eUdVTVZFT0UyQlNrZWtFMU9DdV9XRnp5OE5YRlFndjB0VTlacFdXWEQ5T0RVWmJhek1lSkg1TUFWbVlmMFhSWndRMXdueW5QRkNoOHV0YXdsSG1yTllYOHNBTjI2WnpnOUcyTUlYRVlVQjNucUoxUVE?oc=5",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNODUwYkM4elFCemk0UkZjZU16djZHNl84WlJFcWxNUzhZcHdfV2hRVXhDUlU1Wm42Yzlrdy1xMThDb3dCcU5RS3d4eUdVTVZFT0UyQlNrZWtFMU9DdV9XRnp5OE5YRlFndjB0VTlacFdXWEQ5T0RVWmJhek1lSkg1TUFWbVlmMFhSWndRMXdueW5QRkNoOHV0YXdsSG1yTllYOHNBTjI2WnpnOUcyTUlYRVlVQjNucUoxUV",
-      "source": "Google News — ADHD Research",
-      "lang": "EN",
-      "icon": "🔬",
-      "date": "2026-11-09T17:32:15.000Z",
-      "domain": "news.google.com"
-    },
-    {
-      "id": 26,
-      "title": "What’s Fogging Your Brain? Signs of Aging vs. ADHD",
-      "link": "https://www.additudemag.com/signs-of-aging-adhd-cognitive-function/",
-      "description": null,
-      "source": "ADDitude Magazine",
-      "lang": "EN",
-      "icon": "📰",
-      "date": "2026-11-09T10:37:29.000Z",
-      "domain": "additudemag.com"
-    },
-    {
-      "id": 27,
-      "title": "2-for-1 ADDitude Magazine Offer!",
-      "link": "https://www.additudemag.com/magazine-2-for-1/",
-      "description": null,
-      "source": "ADDitude Magazine",
-      "lang": "EN",
-      "icon": "📰",
-      "date": "2026-11-06T14:55:57.000Z",
-      "domain": "additudemag.com"
-    },
-    {
-      "id": 28,
-      "title": "The Urgency of Early ADHD Intervention",
-      "link": "https://www.additudemag.com/early-intervention-adhd-diagnosis-age/",
-      "description": null,
-      "source": "ADDitude Magazine",
-      "lang": "EN",
-      "icon": "📰",
-      "date": "2026-11-06T09:23:29.000Z",
-      "domain": "additudemag.com"
-    },
-    {
-      "id": 29,
-      "title": "Web-émission – Tu serais pas un peu TDAH ? - Inserm",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObzgtcUJaUjZ2N3E5M0JvdEhqV1ZBSnlDbFdPOC1YYzFGSTRnTlNVenpVdmtta21KbmtndzUwbWxBRXVjX3FUV3ZkNjFSNC1wS3h2UHJOT08waHptQUFjbmpUdVdzSEVjUERybUZnbXFzdHhYUmJ5NFo5aHpXLVE3MEd0WjRFSWpTTnc?oc=5",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxObzgtcUJaUjZ2N3E5M0JvdEhqV1ZBSnlDbFdPOC1YYzFGSTRnTlNVenpVdmtta21KbmtndzUwbWxBRXVjX3FUV3ZkNjFSNC1wS3h2UHJOT08waHptQUFjbmpUdVdzSEVjUERybUZnbXFzdHhYUmJ5NFo5aHpXLVE3MEd0WjRFSWpTTnc?oc=5\" target=\"_blank\">Web-émission – Tu serais pas un peu TDAH",
-      "source": "Google News — TDAH",
-      "lang": "FR",
-      "icon": "🇫🇷",
-      "date": "2026-11-06T08:00:00.000Z",
-      "domain": "news.google.com"
-    },
-    {
-      "id": 30,
-      "title": "Vivre avec un TSA et un TDAH : qu'est-ce que l'AuDHD ? - Handicap.fr",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWDZYdWE1MnJUYVFuazVxRzBHZHFld3p0RzRIYVdpbDJGZHhuRUJ5SHR4OVo2Wm9NOUJiSDJUUFpIWUZMLU9DbkRVcmc3YWJaSFJDczNiVDliV21TX3JlOVpXNGU0bkNTenFZNHF6UTA5OWpYZ010UjVONG0yTmxxY0J2OEFMb0toaTNGVEp0SzFYRDJtVG04Uk5ZQQ?oc=5",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNWDZYdWE1MnJUYVFuazVxRzBHZHFld3p0RzRIYVdpbDJGZHhuRUJ5SHR4OVo2Wm9NOUJiSDJUUFpIWUZMLU9DbkRVcmc3YWJaSFJDczNiVDliV21TX3JlOVpXNGU0bkNTenFZNHF6UTA5OWpYZ010UjVONG0yTmxxY0J2OEFMb0toaTNGVEp0SzFYRDJtVG04Uk5ZQQ?oc=5\" target=\"_blank\">Vivre avec un TSA",
-      "source": "Google News — TDAH",
-      "lang": "FR",
-      "icon": "🇫🇷",
-      "date": "2026-11-05T08:00:00.000Z",
-      "domain": "news.google.com"
     }
   ]
 }
